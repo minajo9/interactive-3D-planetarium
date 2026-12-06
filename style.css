@@ -1,0 +1,128 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: black;
+    color: white;
+    font-family: Arial, sans-serif;
+    overflow: hidden;
+}
+
+#space {
+    position:fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+}
+
+.welcome {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    z-index: 2;
+    animation: fadeIn 2s ease-in-out;
+}
+
+.welcome h1 {
+    font-size: 48px;
+    font-weight: 300;
+    letter-spacing: 3px;
+    margin-bottom: 30px;
+}
+
+.welcome button {
+    padding: 15px 35px;
+    font-size: 18px;
+    background-color: transparent;
+    color: white;
+    border: 1px, solid, white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.welcome button:hover {
+    background-color: white;
+    color: black;
+    transform: scale(1.05);
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+.orbit {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.orbit-one {
+    width: 450px;
+    height: 450px;
+    transform: translate(-50%, -50%);
+}
+
+.orbit-two {
+    width: 850px;
+    height: 280px;
+    transform: translate(-50%,-50%) rotate(-25deg);
+}
+
+.solar-system {
+    position: fixed;
+    top: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    z-index: 2;
+    animation: fadeIn 2s ease-in-out;
+}
+
+.solar-system h1 {
+    font-size: 36px;
+    font-weight: 300;
+    letter-spacing: 4px;
+    margin: 0;
+}
+
+.back-button {
+    position: fixed;
+    top: 30px;
+    left: 30px;
+    padding: 10px 20px;
+    background-color: transparent;
+    color: white;
+    border: 1px solid white;
+    border-radius: 8px;
+    cursor: pointer;
+    z-index: 2;
+    transition: 0.3s ease;
+}
+
+.back-button:hover {
+    background-color: white;
+    color: black;
+}
+
+#planets {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
