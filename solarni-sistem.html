@@ -7,15 +7,58 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
     <canvas id="space"></canvas>
     <canvas id="planets"></canvas>
+
+    <div id="planet-labels"></div>
+
     <header class="solar-system">
-            <h1>Solarni sistem</h1>
+        <h1>Solarni sistem</h1>
     </header>
+
     <button class="back-button" onclick="window.location.href='pocetna.html'">
         ← Nazad
     </button>
+
+    <div id="planet-info" class="info-panel">
+
+        <button id="close-info" class="close-info" aria-label="Zatvori informacije">
+            &times;
+        </button>
+
+        <div id="info-type"></div>
+        <h2 id="info-name"></h2>
+        <p id="info-description"></p>
+
+        <div class="info-grid">
+
+            <div class="info-item">
+                <span>Prečnik</span>
+                <strong id="info-diameter"></strong>
+            </div>
+
+            <div class="info-item">
+                <span>Udaljenost od Sunca</span>
+                <strong id="info-distance"></strong>
+            </div>
+
+            <div class="info-item">
+                <span>Orbitalni period</span>
+                <strong id="info-orbit"></strong>
+            </div>
+
+            <div class="info-item">
+                <span>Period rotacije</span>
+                <strong id="info-rotation"></strong>
+            </div>
+
+        </div>
+
+    </div>
+
     <script src="script.js"></script>
     <script src="planete.js"></script>
+
 </body>
 </html>
