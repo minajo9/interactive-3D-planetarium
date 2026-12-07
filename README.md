@@ -1,77 +1,67 @@
-Interactive 3D Virtual Planetarium
+# Interactive 3D Virtual Planetarium
 
 An interactive educational web application developed as part of my bachelor's thesis at the University of Belgrade, School of Electrical Engineering.
 
-Live Demo
+The project aims to provide an engaging environment for exploring the Solar System through interactive 3D graphics.
 
-https://minajo9.github.io/interactive-3D-planetarium/
+## Live Demo
 
-Technologies
+[Launch the Interactive 3D Virtual Planetarium](https://minajo9.github.io/interactive-3D-planetarium/index.html)
 
-HTML5
+## Technologies
 
-CSS3
+- HTML5
+- CSS3
+- JavaScript
+- WebGL
+- GLSL Shaders
 
-JavaScript
+## Current Features
 
-WebGL
+- Interactive 3D visualization of the Sun and all eight planets
+- Textured planetary models
+- Individual planetary rotation animations
+- Saturn's ring system with custom geometry and transparency
+- Animated starfield background
+- Dynamic planetary labels
+- Interactive planet selection
+- Animated enlargement of selected planets
+- Educational information panels with planetary characteristics
 
-GLSL Shaders
+## Technical Implementation
 
-Current Features
+- Procedural generation of sphere and ring geometry
+- Custom vertex and fragment shaders
+- Matrix transformations and perspective projection
+- Reusable geometry buffers and rendering functions
+- Texture mapping and alpha blending
+- Screen-space hit detection
+- Animation interpolation and event handling
 
-3D visualization of the Sun and all eight planets
+The application is implemented using native WebGL without external 3D rendering libraries, with an emphasis on reusable code, modularity and interactive functionality.
 
-Textured planetary models with individual rotation animations
-
-Saturn's ring system with custom geometry and transparency
-
-Dynamic planetary labels
-
-Interactive planet selection
-
-Animated focus and enlargement of selected planets
-
-Educational information panels containing planetary characteristics
-
-Adaptive perspective projection
-
-Technical Implementation
-
-Procedural generation of sphere and ring geometry
-
-Custom vertex and fragment shaders
-
-Matrix transformations and perspective projection
-
-Reusable geometry buffers and rendering functions
-
-Texture mapping and alpha blending
-
-Screen-space hit detection
-
-Animation interpolation and event handling
-
-The application is implemented using native WebGL without external 3D rendering libraries.
-
-Project Status
+## Project Status
 
 Functional prototype under active development as part of my bachelor's thesis.
 
-Future Improvements
+## Future Improvements
 
-Additional navigation and exploration options
+- Enhanced lighting and visual effects
+- Orbital motion simulation
+- Additional navigation and exploration options
+- Expanded educational content
+- Responsive design improvements
+- Further code optimization
 
-Enhanced lighting and visual effects
+## Source Code
 
-Orbital motion simulation
+[GitHub Repository](https://github.com/minajo9/interactive-3D-planetarium)
 
-Multilingual support
+## Author
 
-Further code optimization
+**Mina Joksimović**
 
-Author
+University of Belgrade – School of Electrical Engineering
 
-Mina Joksimović
-
+Telecommunications and Information Technology – Audio and Video Technologies
 Electrical Engineering – Telecommunications and Information Technology
